@@ -314,6 +314,13 @@ h1 {
 .chip:hover { background: var(--accent); color: #fff; }
 
 /* ======================= PUBLICATIONS (list) ======================= */
+.pub-group {
+  font-family: var(--font-display);
+  font-size: var(--sh-size);
+  font-weight: var(--sh-weight);
+  color: var(--ink);
+}
+.pub-list + .pub-group { margin-top: 1.5rem; }
 .pub-list { display: flex; flex-direction: column; }
 .pub-item {
   display: grid;
@@ -376,6 +383,7 @@ h1 {
 .pub-badge.accepted { background: color-mix(in srgb,#3a9e5a 16%,var(--paper)); color:#2a6e40; }
 .pub-badge.conf { background: var(--accent-light); color: var(--accent-dark); }
 .pub-badge.workshop { background: color-mix(in srgb,#b8912e 18%,var(--paper)); color:#7a5a10; }
+.pub-badge.review { background: color-mix(in srgb, var(--ink) 9%, var(--paper)); color: var(--ink-soft); }
 
 /* ======================= TIMELINE (exp + edu) ======================= */
 .timeline { display: flex; flex-direction: column; }
